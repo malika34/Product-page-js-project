@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product-page</title>
+    <link rel="shortcut icon" href="img/product.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="product-container">
+        <div class="product-image">
+            <img id="mainImage" src="img/product-1.webp" alt="Product">
+            <div class="color-options">
+                <div class="color-btn" style="background:#ffffff" onclick="changeImage('white')"></div>
+                <div class="color-btn" style="background:#87CEEB" onclick="changeImage('sky')"></div>
+                <div class="color-btn" style="background:#000000" onclick="changeImage('black')"></div>
+            </div>
+        </div>
+
+        <div class="product-details">
+            <h1>Classic T-Shirt</h1>
+            <div class="price">$25.00 <span class="sale">(20% OFF)</span></div>
+            <p class="description">
+                This premium quality T-shirt is crafted from 100% cotton, designed for ultimate comfort and style.
+                Perfect for
+                casual wear and available in multiple colors.
+            </p>
+
+            <div class="sizes">
+                <span>Size:</span>
+                <div class="size-container">
+                    <button class="size-option">S</button>
+                    <button class="size-option">M</button>
+                    <button class="size-option">L</button>
+                    <button class="size-option">XL</button>
+                    <button class="size-option">XXL</button>
+                    <span id="sizeSelected"> No Size Selected</span>
+                </div>
+            </div>
+
+
+            <div class="colors">
+                <span>Colors:</span> <span id="colorSelected">No color selected</span>
+            </div>
+
+            <div class="quantity">
+                <span>Qty:</span>
+                <input type="number" min="1" value="1">
+            </div>
+
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
